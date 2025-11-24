@@ -4,8 +4,8 @@ import (
 	"context"
 	"encoding/json"
 
-	"github.com/vertikon/mcp-hulk/internal/services"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-procurement-core/internal/services"
+	"github.com/vertikon/mcp-procurement-core/pkg/logger"
 	"go.uber.org/zap"
 )
 

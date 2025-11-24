@@ -7,8 +7,8 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/vertikon/mcp-hulk/internal/infrastructure/cloud/kubernetes"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-procurement-core/internal/infrastructure/cloud/kubernetes"
+	"github.com/vertikon/mcp-procurement-core/pkg/logger"
 	"go.uber.org/zap"
 )
 
